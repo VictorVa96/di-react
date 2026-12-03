@@ -1,5 +1,3 @@
-
-
 import js from '@eslint/js';
 import prettier, { rules } from 'eslint-config-prettier';
 import reactHooks from 'eslint-plugin-react-hooks';
