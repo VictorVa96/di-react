@@ -29,7 +29,7 @@ describe('Cart', () => {
     expect(screen.getByRole('cell', { name: 'SRV' })).toBeInTheDocument();
     expect(
       screen.getByRole('img', { name: 'Guitarra Lukather' })
-    ).toHaveAttribute('src', '/img/guitarra_01.jpg');
+    ).toHaveAttribute('src', 'img/guitarra_01.jpg');
     expect(screen.getByText('$947')).toBeInTheDocument();
     expect(
       screen.getByRole('button', { name: 'Vaciar carrito' })
